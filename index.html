@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>برای آقای امامی 💕</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;
+font-family:Tahoma,Arial,sans-serif;background:linear-gradient(135deg,#fff3f7,#f8e3eb);
+color:#5b3945;overflow:hidden}
+.card{width:min(90%,440px);padding:45px 28px;text-align:center;background:#ffffffdd;
+border:1px solid #efd1dc;border-radius:30px;box-shadow:0 20px 60px #8f52631f}
+.heart{font-size:42px;margin-bottom:14px}h1{font-size:23px;line-height:2;margin:0 0 12px}
+p{font-size:17px;line-height:2;margin:0 0 25px}
+button{border:0;border-radius:999px;padding:15px 34px;background:#c97894;color:#fff;
+font-size:17px;cursor:pointer;font-family:inherit;box-shadow:0 8px 20px #c9789444}
+button:active{transform:scale(.97)}
+.hidden{display:none}.fade{animation:fade .55s ease}
+@keyframes fade{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+.final{font-size:24px;line-height:2;font-weight:bold;color:#a95270}
+.reply{margin-top:22px;font-size:22px;line-height:2;font-weight:bold;color:#a95270}
+.small{font-size:15px;color:#94707c;margin-top:10px}
+</style>
+</head>
+<body>
+<main class="card">
+<section id="first">
+<div class="heart">♡</div>
+<h1>سلام آقای امامی، من خانومتونم :)))💕</h1>
+<p>خواستم بهت بگم که ….</p>
+<button onclick="document.getElementById('first').classList.add('hidden');document.getElementById('second').classList.remove('hidden')">بزن رو این</button>
+</section>
+<section id="second" class="hidden fade">
+<div class="heart">♡</div>
+<div class="final">می‌خواستم بگم<br>دوستت ندارم :)))<br>بی‌نمکم خودتی 🙂‍↔️</div>
+<div class="reply">من دوستت دارم عزیزم 😌🎀</div>
+<div class="small">تا نمکای بعدیم، خدانگهدارتتت پیشی 🥹</div>
+</section>
+</main>
+</body>
+</html>
